@@ -1,7 +1,0 @@
-export const services = [
- {slug:"blasting-kapal",title:"Blasting Kapal",seo:"Jasa Blasting Kapal & Sandblasting",image:"tongkang-sebelum",desc:"Persiapan permukaan kapal untuk mendukung proses perawatan dan pelapisan.",scope:["Peninjauan kondisi karat dan lapisan lama","Penentuan metode blasting sesuai permukaan","Pembersihan sisa abrasif sebelum pelapisan"]},
- {slug:"painting-kapal",title:"Painting Kapal",seo:"Jasa Painting & Pengecatan Kapal",image:"painting-lambung",desc:"Layanan pengecatan kapal sesuai kebutuhan permukaan dan proyek.",scope:["Lambung, dek, dan bangunan atas","Aplikasi primer hingga lapisan akhir","Pemeriksaan visual tiap lapisan"]},
- {slug:"marine-coating",title:"Marine Coating",seo:"Marine Coating untuk Industri Maritim",image:"tongkang-primer",desc:"Pelapisan permukaan untuk berbagai kebutuhan industri maritim.",scope:["Pemilihan sistem cat sesuai area paparan","Area bawah air, boot top, dan atas air","Mengikuti data teknis produk yang digunakan"]},
- {slug:"surface-preparation",title:"Surface Preparation",seo:"Perawatan Permukaan Kapal",image:"persiapan-lambung",desc:"Persiapan permukaan sebelum proses pelapisan.",scope:["Pembersihan kotoran, garam, dan minyak","Penanganan area berkarat","Pengecekan kesiapan permukaan"]},
- {slug:"industrial-coating",title:"Industrial Coating",seo:"Industrial Coating Struktur Baja",image:"coating-dek",desc:"Layanan coating untuk struktur baja dan kebutuhan industri.",scope:["Struktur baja dan komponen fabrikasi","Sistem pelapisan anti korosi","Perawatan dan pengecatan ulang"]},
-];
